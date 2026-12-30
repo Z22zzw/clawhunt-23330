@@ -1,0 +1,21 @@
+{
+  "verified": {
+    "gpu": "Tesla T4, 14913, 580.82.07",
+    "executable": "/content/gt-tools/blender-4.5.3-linux-x64/blender",
+    "exe_sha256": "5e15447670804c855fef6033ac9b8fd82696b762095becf0df79b1c2f8034397",
+    "model_sha256": "8d523e8924b56cde942cf60ce301701f8698222dc0a921211cdee229dd4a770d",
+    "src": {
+      "shared/produce.py": "e00b1f5fffa94dea53d7f14d23422f5ae1393cfa333d933eb520b65178cb72cf",
+      "shared/bootstrap.py": "d3d5b166e4a319772fd526c3be51688c8ff008d9cdc1d744f299fd127840a533",
+      "shared/render.py": "9d201bd77bbc031ecc81214c871d5b16b6d5592481505164a8656eaa44b34579",
+      "23330/Verify/studio.py": "5415857302488dad19006bcb22f12fca33ca67b7945426a3f69f985754a84cf4",
+      "23330/Verify/project.py": "177e3945df1b56b0cb6d53dea7693496fbdd99bb497bf02f3d69a2a92bbf81b7",
+      "23330/Verify/verify.py": "5555f1297958c7fc6addd7677e9a81b0e918165f4a1078aa00b5f441503a44ef"
+    },
+    "verified_at": "2026-12-30T00:43:04.355239+00:00"
+  },
+  "finished": "2026-12-30T00:47:13.425580+00:00",
+  "source": "https://download.blender.org/release/Blender4.5/blender-4.5.3-linux-x64.tar.xz",
+  "blender_archive_sha256": "975c58fcb244273838534bba771e64ad87739216b0f9b39a888531a49a72d845",
+  "device": "Tesla T4, 14913, 580.82.07"
+}

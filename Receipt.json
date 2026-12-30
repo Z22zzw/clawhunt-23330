@@ -1,0 +1,32 @@
+{
+  "status": "INTEGRITY_CHECKED_PENDING_INDEPENDENT_REVIEW",
+  "order": "23330",
+  "zip_sha256": "86298a33e2eb34b60924bfa57117ad6f1a76d52bd7673d0ea7fdd1d9771bf475",
+  "model": "Reference/Manta.blend",
+  "model_sha256": "8d523e8924b56cde942cf60ce301701f8698222dc0a921211cdee229dd4a770d",
+  "images": {
+    "Evidence/01-Cover.png": {
+      "wh": [
+        1920,
+        1440
+      ],
+      "sha256": "7703fcecabe39e182e9eb8f248aea40c0ff114ec4b046f57436b534fad2c2bdb"
+    },
+    "Evidence/02-Plan.png": {
+      "wh": [
+        1920,
+        1440
+      ],
+      "sha256": "21d40426b1358a79a68d80402cb2e9537579a28bb507746a83ded741e15808c4"
+    },
+    "Evidence/03-Trim.png": {
+      "wh": [
+        1920,
+        1440
+      ],
+      "sha256": "ea0655e877e1d1af78a709233eccd3ee7d3d8b0c98167a2cda928e4781748810"
+    }
+  },
+  "gpu": "Tesla T4, 14913, 580.82.07",
+  "video": null
+}

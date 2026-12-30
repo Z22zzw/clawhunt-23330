@@ -1,0 +1,29 @@
+{
+  "order": "23330",
+  "label": "Manta",
+  "stage": "Rendered on Colab; pending visual and rights review",
+  "archive": "Packages\\23330-Manta-T4-review.zip",
+  "zip_sha256": "86298a33e2eb34b60924bfa57117ad6f1a76d52bd7673d0ea7fdd1d9771bf475",
+  "result_directory": "23330\\T4-86298a33e2",
+  "raw_manifest": "23330\\T4-86298a33e2\\Delivery.json",
+  "gpu": "Tesla T4",
+  "peak_utilization_pct": 99,
+  "driver": "580.82.07",
+  "gpu_samples": 194,
+  "files_verified": 25,
+  "source_entries_rebuilt_in_replay_notebook": [
+    "shared/bootstrap.py",
+    "shared/produce.py",
+    "shared/render.py",
+    "23330/Original.json",
+    "23330/Original.md",
+    "23330/Provenance.json",
+    "23330/README.md",
+    "23330/Rights.md",
+    "23330/Verify/project.py",
+    "23330/Verify/studio.py",
+    "23330/Verify/verify.py"
+  ],
+  "notebook_sha256": "4a3826dd4fd03fde99b30c528c80828d695b0d7dc0accadc80f94dc2df9ada50",
+  "render_source_note": "Use -Replay.ipynb or sources within the verified package. The original input notebook is preserved in work as a preflight reference only."
+}

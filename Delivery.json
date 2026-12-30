@@ -1,0 +1,110 @@
+{
+  "state": "CANDIDATE_REQUIRES_HUMAN_REVIEW",
+  "id": "23330",
+  "gpu": "Tesla T4, 14913, 580.82.07",
+  "model": "Manta.blend",
+  "sha256": "8d523e8924b56cde942cf60ce301701f8698222dc0a921211cdee229dd4a770d",
+  "backend": "OPTIX",
+  "artifacts": {
+    "Original.md": {
+      "bytes": 2201,
+      "sha256": "dc0814f7e674edfe196b36bbc61137ade08f9274da711ff66587a55520ad00e3"
+    },
+    "Rights.md": {
+      "bytes": 759,
+      "sha256": "e8f93267ef004d8aa27e8c67d0c2636e3b57675436f646001a6ce652ac02df5d"
+    },
+    "Provenance.json": {
+      "bytes": 1572,
+      "sha256": "54c6d94aecbff78ea17f743bfe397c890c9768eaeb3a2861ba385e7a0dbb9a83"
+    },
+    "README.md": {
+      "bytes": 2167,
+      "sha256": "51f5805370d63200d28456ff14526035fbee624222ad5b61c136d816da4368ed"
+    },
+    "Original.json": {
+      "bytes": 4837,
+      "sha256": "26942987758b2bedfddb2876cdbccaf1d617438d818aca99ea61942d414e1bf6"
+    },
+    "Verify/studio.py": {
+      "bytes": 4968,
+      "sha256": "5415857302488dad19006bcb22f12fca33ca67b7945426a3f69f985754a84cf4"
+    },
+    "Verify/project.py": {
+      "bytes": 4953,
+      "sha256": "177e3945df1b56b0cb6d53dea7693496fbdd99bb497bf02f3d69a2a92bbf81b7"
+    },
+    "Verify/verify.py": {
+      "bytes": 2917,
+      "sha256": "5555f1297958c7fc6addd7677e9a81b0e918165f4a1078aa00b5f441503a44ef"
+    },
+    "Evidence/03-Trim.png": {
+      "bytes": 2714156,
+      "sha256": "ea0655e877e1d1af78a709233eccd3ee7d3d8b0c98167a2cda928e4781748810"
+    },
+    "Evidence/audit.json": {
+      "bytes": 1064,
+      "sha256": "917cff6c2ca2629fa473e8e850677d301c362a61b19995ddbbd357fa8a359a40"
+    },
+    "Evidence/stills-device.json": {
+      "bytes": 1106,
+      "sha256": "e2d941d8f2ce3b047bcd40c8f588fe0ca0ec34e227f65e40537eaeb1e3a45463"
+    },
+    "Evidence/02-Plan.png": {
+      "bytes": 2674475,
+      "sha256": "21d40426b1358a79a68d80402cb2e9537579a28bb507746a83ded741e15808c4"
+    },
+    "Evidence/toolchain.json": {
+      "bytes": 1251,
+      "sha256": "5a021a9f250f49f7645b45b5c92762fc5b0ff749bd39e59bb5d0562bafc54329"
+    },
+    "Evidence/01-Cover.png": {
+      "bytes": 2645611,
+      "sha256": "7703fcecabe39e182e9eb8f248aea40c0ff114ec4b046f57436b534fad2c2bdb"
+    },
+    "Evidence/proof-device.json": {
+      "bytes": 1097,
+      "sha256": "df43e2b4c7af428f416b443585176fd22eb53c9930917788c12a8dc6440b06f5"
+    },
+    "Reproduce/produce.py": {
+      "bytes": 5353,
+      "sha256": "e00b1f5fffa94dea53d7f14d23422f5ae1393cfa333d933eb520b65178cb72cf"
+    },
+    "Reproduce/bootstrap.py": {
+      "bytes": 2237,
+      "sha256": "d3d5b166e4a319772fd526c3be51688c8ff008d9cdc1d744f299fd127840a533"
+    },
+    "Reproduce/render.py": {
+      "bytes": 3236,
+      "sha256": "9d201bd77bbc031ecc81214c871d5b16b6d5592481505164a8656eaa44b34579"
+    },
+    "Reference/Manta.blend": {
+      "bytes": 263375,
+      "sha256": "8d523e8924b56cde942cf60ce301701f8698222dc0a921211cdee229dd4a770d"
+    },
+    "Evidence/run/build.txt": {
+      "bytes": 143,
+      "sha256": "98d907345f7ddd0e378cf54a557fd6a0896ed880a3c98067c1afc1a52a291fc7"
+    },
+    "Evidence/run/preview-gpu.csv": {
+      "bytes": 4426,
+      "sha256": "b93bb70418df403d25ea7563812271aca610ea801f7a3978d78c65ddc594c922"
+    },
+    "Evidence/run/check.txt": {
+      "bytes": 909,
+      "sha256": "1ad29aaf7caf9933effa7e4b503e18d3ccbe98aa15e95ab4865a537432728e18"
+    },
+    "Evidence/run/finish-gpu.csv": {
+      "bytes": 11536,
+      "sha256": "16ffc0cffcecb67a97dfd4f0946dff36302e741cd581bf327b7da7464a4de342"
+    },
+    "Evidence/run/proof.txt": {
+      "bytes": 187220,
+      "sha256": "1aa0751058d7db4dd706f1e79f337d71d06fea5669a4e43165955fe439d805c1"
+    },
+    "Evidence/run/stills.txt": {
+      "bytes": 188613,
+      "sha256": "a48dea8fa80c5bfdb5ccfde85a98e9cf07c03eb62fea032b24b2b3ebcd7535db"
+    }
+  }
+}

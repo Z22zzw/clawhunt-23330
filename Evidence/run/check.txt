@@ -1,0 +1,5 @@
+{"source_sha256": "8d523e8924b56cde942cf60ce301701f8698222dc0a921211cdee229dd4a770d", "blender": "4.5.3 LTS", "objects": 140, "mesh_count": 125, "materials": 10, "cameras": ["Cover", "Plan", "Trim"], "live_modifiers": {"BEVEL": 93, "WEIGHTED_NORMAL": 93}, "missing_images": [], "libraries": 0, "display_pose_only": {"FoldTab_-1_-1": {"relative_translation": [0.657527, 0.0, 0.0, 0.0], "restored_max_error": 0.0}, "FoldTab_-1_1": {"relative_translation": [0.0, 0.657528, 0.0, 0.0], "restored_max_error": 0.0}, "FoldTab_1_-1": {"relative_translation": [0.0, 0.0, 0.657528, 0.0], "restored_max_error": 0.0}, "FoldTab_1_1": {"relative_translation": [0.0, 0.0, 0.0, 0.657528], "restored_max_error": 0.0}}, "reversible_material_edits": 4, "source_unchanged": true}
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "/content/Astra-23330-p1lgmqy4/23330/Reference/Manta.blend"
+
+Blender quit

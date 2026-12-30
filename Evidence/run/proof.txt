@@ -1,0 +1,1265 @@
+Blender 4.5.3 LTS (hash 67807e1800cc built 2025-09-09 01:38:15)
+Read blend: "/content/Astra-23330-p1lgmqy4/23330/Reference/Manta.blend"
+Fra:1 Mem:31.66M (Peak 32.53M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Backdrop
+Fra:1 Mem:31.67M (Peak 32.53M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exhibition base
+Fra:1 Mem:33.96M (Peak 33.96M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Edge
+Fra:1 Mem:33.96M (Peak 33.96M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Bounce
+Fra:1 Mem:33.96M (Peak 33.96M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:33.96M (Peak 33.96M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel dot.003
+Fra:1 Mem:34.13M (Peak 34.13M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Seal.003
+Fra:1 Mem:34.08M (Peak 34.13M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Felt insert
+Fra:1 Mem:34.43M (Peak 34.43M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.023
+Fra:1 Mem:34.51M (Peak 34.51M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.022
+Fra:1 Mem:34.60M (Peak 34.60M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.021
+Fra:1 Mem:34.68M (Peak 34.68M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.020
+Fra:1 Mem:34.76M (Peak 34.76M) | Time:00:00.92 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.019
+Fra:1 Mem:34.84M (Peak 34.84M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Exhibition inlay
+Fra:1 Mem:34.92M (Peak 34.92M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.018
+Fra:1 Mem:34.99M (Peak 34.99M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lower lip
+Fra:1 Mem:35.05M (Peak 35.05M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Colour perimeter.003
+Fra:1 Mem:35.12M (Peak 35.12M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Colour seam
+Fra:1 Mem:35.14M (Peak 35.14M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.003
+Fra:1 Mem:35.29M (Peak 35.29M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shell
+Fra:1 Mem:35.32M (Peak 35.32M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown
+Fra:1 Mem:35.35M (Peak 35.35M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain rim.003
+Fra:1 Mem:35.46M (Peak 35.46M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Satin inset
+Fra:1 Mem:35.50M (Peak 35.50M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib
+Fra:1 Mem:35.56M (Peak 35.56M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.001
+Fra:1 Mem:35.54M (Peak 35.56M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rosette bowl.003
+Fra:1 Mem:35.68M (Peak 35.68M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.002
+Fra:1 Mem:35.71M (Peak 35.71M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.003
+Fra:1 Mem:35.75M (Peak 35.75M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decal seal.003
+Fra:1 Mem:35.90M (Peak 35.90M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.004
+Fra:1 Mem:35.89M (Peak 35.90M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.005
+Fra:1 Mem:35.96M (Peak 35.96M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.011
+Fra:1 Mem:35.93M (Peak 35.96M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.006
+Fra:1 Mem:36.03M (Peak 36.03M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.010
+Fra:1 Mem:36.04M (Peak 36.04M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.007
+Fra:1 Mem:36.07M (Peak 36.07M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.009
+Fra:1 Mem:36.11M (Peak 36.11M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.008
+Fra:1 Mem:36.15M (Peak 36.15M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Accent panel.003
+Fra:1 Mem:36.19M (Peak 36.19M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.009
+Fra:1 Mem:36.22M (Peak 36.22M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain cover.003
+Fra:1 Mem:36.26M (Peak 36.26M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown rib.010
+Fra:1 Mem:36.29M (Peak 36.29M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Graphic fin.003
+Fra:1 Mem:36.32M (Peak 36.32M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Badge
+Fra:1 Mem:36.47M (Peak 36.47M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel dot.002
+Fra:1 Mem:36.59M (Peak 36.59M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wave emblem
+Fra:1 Mem:36.57M (Peak 36.59M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Seal.002
+Fra:1 Mem:36.76M (Peak 36.76M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wave emblem.001
+Fra:1 Mem:36.72M (Peak 36.76M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wave emblem.002
+Fra:1 Mem:36.79M (Peak 36.79M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.017
+Fra:1 Mem:36.79M (Peak 36.80M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Face trim
+Fra:1 Mem:36.88M (Peak 36.88M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.016
+Fra:1 Mem:36.95M (Peak 36.95M) | Time:00:00.93 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Light slit
+Fra:1 Mem:37.01M (Peak 37.01M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.015
+Fra:1 Mem:37.11M (Peak 37.11M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.014
+Fra:1 Mem:37.09M (Peak 37.11M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Soft landing block
+Fra:1 Mem:37.20M (Peak 37.20M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.013
+Fra:1 Mem:37.27M (Peak 37.27M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lower piping
+Fra:1 Mem:37.30M (Peak 37.30M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.012
+Fra:1 Mem:37.41M (Peak 37.41M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Colour perimeter.002
+Fra:1 Mem:37.40M (Peak 37.41M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat
+Fra:1 Mem:37.52M (Peak 37.52M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.002
+Fra:1 Mem:37.63M (Peak 37.63M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.001
+Fra:1 Mem:37.66M (Peak 37.66M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.002
+Fra:1 Mem:37.80M (Peak 37.80M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.003
+Fra:1 Mem:37.75M (Peak 37.80M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain rim.002
+Fra:1 Mem:37.90M (Peak 37.90M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.004
+Fra:1 Mem:37.88M (Peak 37.90M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.005
+Fra:1 Mem:37.95M (Peak 37.95M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rosette bowl.002
+Fra:1 Mem:37.92M (Peak 37.95M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Light slit.001
+Fra:1 Mem:38.06M (Peak 38.06M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Soft landing block.001
+Fra:1 Mem:38.10M (Peak 38.10M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Lower piping.001
+Fra:1 Mem:38.14M (Peak 38.14M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decal seal.002
+Fra:1 Mem:38.25M (Peak 38.25M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.006
+Fra:1 Mem:38.28M (Peak 38.28M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.007
+Fra:1 Mem:38.31M (Peak 38.31M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.008
+Fra:1 Mem:38.32M (Peak 38.32M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.008
+Fra:1 Mem:38.41M (Peak 38.41M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.009
+Fra:1 Mem:38.42M (Peak 38.42M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.007
+Fra:1 Mem:38.46M (Peak 38.46M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.010
+Fra:1 Mem:38.46M (Peak 38.46M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.006
+Fra:1 Mem:38.54M (Peak 38.54M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side pleat.011
+Fra:1 Mem:38.53M (Peak 38.54M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Accent panel.002
+Fra:1 Mem:38.60M (Peak 38.60M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain cover.002
+Fra:1 Mem:38.60M (Peak 38.60M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel medallion
+Fra:1 Mem:38.75M (Peak 38.75M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Graphic fin.002
+Fra:1 Mem:38.78M (Peak 38.78M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel dot.001
+Fra:1 Mem:38.81M (Peak 38.81M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel medallion.001
+Fra:1 Mem:39.03M (Peak 39.03M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel medallion.002
+Fra:1 Mem:39.00M (Peak 39.03M) | Time:00:00.94 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Seal.001
+Fra:1 Mem:39.22M (Peak 39.22M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel medallion.003
+Fra:1 Mem:39.47M (Peak 39.47M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.010
+Fra:1 Mem:39.50M (Peak 39.50M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.009
+Fra:1 Mem:39.58M (Peak 39.58M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.008
+Fra:1 Mem:39.66M (Peak 39.66M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.007
+Fra:1 Mem:39.67M (Peak 39.67M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Badge glint
+Fra:1 Mem:39.83M (Peak 39.83M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.006
+Fra:1 Mem:39.84M (Peak 39.84M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Glaze
+Fra:1 Mem:39.99M (Peak 39.99M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Colour perimeter.001
+Fra:1 Mem:40.00M (Peak 40.00M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Graphic fin
+Fra:1 Mem:40.12M (Peak 40.12M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.001
+Fra:1 Mem:40.22M (Peak 40.22M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain cover
+Fra:1 Mem:40.26M (Peak 40.26M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Accent panel
+Fra:1 Mem:40.31M (Peak 40.31M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain rim.001
+Fra:1 Mem:40.35M (Peak 40.35M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping
+Fra:1 Mem:40.44M (Peak 40.44M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.001
+Fra:1 Mem:40.48M (Peak 40.48M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rosette bowl.001
+Fra:1 Mem:40.48M (Peak 40.48M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.002
+Fra:1 Mem:40.62M (Peak 40.62M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decal seal
+Fra:1 Mem:40.73M (Peak 40.73M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decal seal.001
+Fra:1 Mem:40.84M (Peak 40.84M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rosette bowl
+Fra:1 Mem:40.95M (Peak 40.95M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.005
+Fra:1 Mem:40.98M (Peak 40.98M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.004
+Fra:1 Mem:40.99M (Peak 40.99M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain rim
+Fra:1 Mem:41.14M (Peak 41.14M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Striping.003
+Fra:1 Mem:41.17M (Peak 41.17M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk
+Fra:1 Mem:41.28M (Peak 41.28M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Accent panel.001
+Fra:1 Mem:41.31M (Peak 41.31M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Porcelain cover.001
+Fra:1 Mem:41.42M (Peak 41.42M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Graphic fin.001
+Fra:1 Mem:41.39M (Peak 41.42M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Colour perimeter
+Fra:1 Mem:41.46M (Peak 41.46M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Enamel dot
+Fra:1 Mem:41.47M (Peak 41.47M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal
+Fra:1 Mem:41.62M (Peak 41.62M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.001
+Fra:1 Mem:41.74M (Peak 41.74M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.002
+Fra:1 Mem:41.83M (Peak 41.83M) | Time:00:00.95 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.003
+Fra:1 Mem:41.90M (Peak 41.90M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Seal
+Fra:1 Mem:41.91M (Peak 41.91M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.004
+Fra:1 Mem:42.06M (Peak 42.06M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Decorative petal.005
+Fra:1 Mem:42.18M (Peak 42.18M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:42.18M (Peak 42.18M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:42.18M (Peak 42.18M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:42.18M (Peak 42.18M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:42.18M (Peak 42.18M) | Time:00:00.96 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:42.27M (Peak 69.55M) | Time:00:03.23 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:42.27M (Peak 69.55M) | Time:00:03.23 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:42.27M (Peak 69.55M) | Time:00:03.23 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:42.27M (Peak 69.55M) | Time:00:03.23 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:42.27M (Peak 69.55M) | Time:00:03.23 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:42.27M (Peak 69.55M) | Time:00:03.23 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:42.30M (Peak 69.55M) | Time:00:03.23 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:42.30M (Peak 69.55M) | Time:00:03.23 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:42.30M (Peak 69.55M) | Time:00:03.23 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:42.30M (Peak 69.55M) | Time:00:03.23 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:42.30M (Peak 69.55M) | Time:00:03.23 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.24 | Mem:0.05M, Peak:0.05M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Cube 2/28 | Building BVH
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Cube 2/28 | Building OptiX acceleration structure
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH light 130/129 | Building BVH
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH light 130/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Edge 129/129 | Building BVH
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Edge 129/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Bounce 128/129 | Building BVH
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Bounce 128/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Key 127/129 | Building BVH
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Key 127/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Cylinder.030 126/129 | Building BVH
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.24 | Mem:1.37M, Peak:1.37M | Scene, ViewLayer | Updating Geometry BVH Cylinder.030 126/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.24 | Mem:1.41M, Peak:1.42M | Scene, ViewLayer | Updating Geometry BVH Cylinder 3/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.24 | Mem:1.41M, Peak:1.42M | Scene, ViewLayer | Updating Geometry BVH Cylinder 3/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.72M (Peak 69.55M) | Time:00:03.24 | Mem:1.49M, Peak:1.61M | Scene, ViewLayer | Updating Geometry BVH Cylinder.029 125/129 | Building BVH
+Fra:1 Mem:43.72M (Peak 69.55M) | Time:00:03.24 | Mem:1.49M, Peak:1.61M | Scene, ViewLayer | Updating Geometry BVH Cylinder.029 125/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.24 | Mem:1.50M, Peak:1.75M | Scene, ViewLayer | Updating Geometry BVH Cylinder.001 4/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.24 | Mem:1.50M, Peak:1.75M | Scene, ViewLayer | Updating Geometry BVH Cylinder.001 4/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.72M (Peak 69.55M) | Time:00:03.24 | Mem:1.58M, Peak:1.75M | Scene, ViewLayer | Updating Geometry BVH Sphere.024 124/129 | Building BVH
+Fra:1 Mem:43.72M (Peak 69.55M) | Time:00:03.24 | Mem:1.58M, Peak:1.75M | Scene, ViewLayer | Updating Geometry BVH Sphere.024 124/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.24 | Mem:1.56M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Torus 5/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.24 | Mem:1.56M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Torus 5/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.24 | Mem:1.59M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.023 123/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.24 | Mem:1.59M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.023 123/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.24 | Mem:1.61M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.001 6/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.24 | Mem:1.61M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.001 6/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.24 | Mem:1.63M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.022 122/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.24 | Mem:1.63M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.022 122/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.65M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.002 7/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.65M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.002 7/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.66M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.021 121/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.66M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.021 121/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.68M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.003 8/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.68M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.003 8/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.70M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.020 120/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.70M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Sphere.020 120/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.72M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.004 9/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.72M, Peak:1.82M | Scene, ViewLayer | Updating Geometry BVH Cube.004 9/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.73M, Peak:1.84M | Scene, ViewLayer | Updating Geometry BVH Sphere.019 119/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.73M, Peak:1.84M | Scene, ViewLayer | Updating Geometry BVH Sphere.019 119/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.75M, Peak:1.84M | Scene, ViewLayer | Updating Geometry BVH Cube.005 10/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.75M, Peak:1.84M | Scene, ViewLayer | Updating Geometry BVH Cube.005 10/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.77M, Peak:1.88M | Scene, ViewLayer | Updating Geometry BVH Torus.005 118/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.77M, Peak:1.88M | Scene, ViewLayer | Updating Geometry BVH Torus.005 118/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.78M, Peak:1.88M | Scene, ViewLayer | Updating Geometry BVH Cube.006 11/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.25 | Mem:1.78M, Peak:1.88M | Scene, ViewLayer | Updating Geometry BVH Cube.006 11/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.80M, Peak:1.91M | Scene, ViewLayer | Updating Geometry BVH Cylinder.028 117/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.25 | Mem:1.80M, Peak:1.91M | Scene, ViewLayer | Updating Geometry BVH Cylinder.028 117/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.25 | Mem:1.83M, Peak:1.91M | Scene, ViewLayer | Updating Geometry BVH Cube.007 12/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.25 | Mem:1.83M, Peak:1.91M | Scene, ViewLayer | Updating Geometry BVH Cube.007 12/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.83M, Peak:1.95M | Scene, ViewLayer | Updating Geometry BVH Cylinder.027 116/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.83M, Peak:1.95M | Scene, ViewLayer | Updating Geometry BVH Cylinder.027 116/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.26 | Mem:1.87M, Peak:1.95M | Scene, ViewLayer | Updating Geometry BVH Cube.008 13/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.26 | Mem:1.87M, Peak:1.95M | Scene, ViewLayer | Updating Geometry BVH Cube.008 13/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.87M, Peak:1.98M | Scene, ViewLayer | Updating Geometry BVH Cylinder.026 115/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.87M, Peak:1.98M | Scene, ViewLayer | Updating Geometry BVH Cylinder.026 115/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.26 | Mem:1.90M, Peak:1.98M | Scene, ViewLayer | Updating Geometry BVH Cube.009 14/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.26 | Mem:1.90M, Peak:1.98M | Scene, ViewLayer | Updating Geometry BVH Cube.009 14/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.90M, Peak:2.01M | Scene, ViewLayer | Updating Geometry BVH Cylinder.025 114/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.90M, Peak:2.01M | Scene, ViewLayer | Updating Geometry BVH Cylinder.025 114/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.26 | Mem:1.93M, Peak:2.01M | Scene, ViewLayer | Updating Geometry BVH Cube.010 15/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.26 | Mem:1.93M, Peak:2.01M | Scene, ViewLayer | Updating Geometry BVH Cube.010 15/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.93M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.062 113/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.93M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.062 113/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.94M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.011 16/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.94M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.011 16/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.94M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.061 112/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.94M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.061 112/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.95M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.012 17/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.26 | Mem:1.95M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.012 17/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.96M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.060 111/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.96M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.060 111/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.97M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.013 18/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.97M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.013 18/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.97M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.059 110/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.97M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.059 110/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.98M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.014 19/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.98M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.014 19/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:1.99M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.058 109/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.01M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.058 109/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.00M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.015 20/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.00M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.015 20/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.01M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.057 108/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.01M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.057 108/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.01M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.016 21/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.01M, Peak:2.05M | Scene, ViewLayer | Updating Geometry BVH Cube.016 21/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.02M, Peak:2.06M | Scene, ViewLayer | Updating Geometry BVH Cylinder.024 107/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.27 | Mem:2.02M, Peak:2.06M | Scene, ViewLayer | Updating Geometry BVH Cylinder.024 107/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.27 | Mem:2.06M, Peak:2.10M | Scene, ViewLayer | Updating Geometry BVH Cylinder.002 22/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.27 | Mem:2.06M, Peak:2.10M | Scene, ViewLayer | Updating Geometry BVH Cylinder.002 22/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.27 | Mem:2.08M, Peak:2.20M | Scene, ViewLayer | Updating Geometry BVH Cylinder.023 106/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.27 | Mem:2.08M, Peak:2.20M | Scene, ViewLayer | Updating Geometry BVH Cylinder.023 106/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.27 | Mem:2.11M, Peak:2.22M | Scene, ViewLayer | Updating Geometry BVH Cube.017 23/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.27 | Mem:2.11M, Peak:2.22M | Scene, ViewLayer | Updating Geometry BVH Cube.017 23/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.10M, Peak:2.22M | Scene, ViewLayer | Updating Geometry BVH Sphere.018 105/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.10M, Peak:2.22M | Scene, ViewLayer | Updating Geometry BVH Sphere.018 105/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.12M, Peak:2.22M | Scene, ViewLayer | Updating Geometry BVH Cube.018 24/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.12M, Peak:2.22M | Scene, ViewLayer | Updating Geometry BVH Cube.018 24/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.13M, Peak:2.24M | Scene, ViewLayer | Updating Geometry BVH Sphere.017 104/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.13M, Peak:2.24M | Scene, ViewLayer | Updating Geometry BVH Sphere.017 104/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.15M, Peak:2.24M | Scene, ViewLayer | Updating Geometry BVH Cube.019 25/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.15M, Peak:2.24M | Scene, ViewLayer | Updating Geometry BVH Cube.019 25/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.17M, Peak:2.27M | Scene, ViewLayer | Updating Geometry BVH Sphere.016 103/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.17M, Peak:2.27M | Scene, ViewLayer | Updating Geometry BVH Sphere.016 103/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.18M, Peak:2.27M | Scene, ViewLayer | Updating Geometry BVH Cube.020 26/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.18M, Peak:2.27M | Scene, ViewLayer | Updating Geometry BVH Cube.020 26/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.20M, Peak:2.31M | Scene, ViewLayer | Updating Geometry BVH Sphere.015 102/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.20M, Peak:2.31M | Scene, ViewLayer | Updating Geometry BVH Sphere.015 102/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.22M, Peak:2.31M | Scene, ViewLayer | Updating Geometry BVH Cube.021 27/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.26M, Peak:2.31M | Scene, ViewLayer | Updating Geometry BVH Cube.021 27/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.23M, Peak:2.34M | Scene, ViewLayer | Updating Geometry BVH Sphere.014 101/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.23M, Peak:2.34M | Scene, ViewLayer | Updating Geometry BVH Sphere.014 101/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.25M, Peak:2.34M | Scene, ViewLayer | Updating Geometry BVH Cube.022 28/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.25M, Peak:2.34M | Scene, ViewLayer | Updating Geometry BVH Cube.022 28/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.27M, Peak:2.37M | Scene, ViewLayer | Updating Geometry BVH Sphere.013 100/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.28 | Mem:2.27M, Peak:2.37M | Scene, ViewLayer | Updating Geometry BVH Sphere.013 100/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.28M, Peak:2.37M | Scene, ViewLayer | Updating Geometry BVH Cube.023 29/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.28 | Mem:2.28M, Peak:2.37M | Scene, ViewLayer | Updating Geometry BVH Cube.023 29/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.30M, Peak:2.41M | Scene, ViewLayer | Updating Geometry BVH Torus.004 99/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.30M, Peak:2.41M | Scene, ViewLayer | Updating Geometry BVH Torus.004 99/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.29 | Mem:2.32M, Peak:2.41M | Scene, ViewLayer | Updating Geometry BVH Cube.024 30/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.29 | Mem:2.32M, Peak:2.41M | Scene, ViewLayer | Updating Geometry BVH Cube.024 30/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.33M, Peak:2.45M | Scene, ViewLayer | Updating Geometry BVH Cylinder.022 98/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.33M, Peak:2.45M | Scene, ViewLayer | Updating Geometry BVH Cylinder.022 98/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.29 | Mem:2.37M, Peak:2.45M | Scene, ViewLayer | Updating Geometry BVH Cube.025 31/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.29 | Mem:2.37M, Peak:2.45M | Scene, ViewLayer | Updating Geometry BVH Cube.025 31/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.29 | Mem:2.38M, Peak:2.45M | Scene, ViewLayer | Updating Geometry BVH Cube.026 32/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.29 | Mem:2.38M, Peak:2.45M | Scene, ViewLayer | Updating Geometry BVH Cube.026 32/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.38M, Peak:2.49M | Scene, ViewLayer | Updating Geometry BVH Cylinder.021 97/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.38M, Peak:2.49M | Scene, ViewLayer | Updating Geometry BVH Cylinder.021 97/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.40M, Peak:2.52M | Scene, ViewLayer | Updating Geometry BVH Cylinder.020 96/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.42M, Peak:2.52M | Scene, ViewLayer | Updating Geometry BVH Cylinder.020 96/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.29 | Mem:2.43M, Peak:2.52M | Scene, ViewLayer | Updating Geometry BVH Cube.027 33/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.29 | Mem:2.43M, Peak:2.52M | Scene, ViewLayer | Updating Geometry BVH Cube.027 33/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.42M, Peak:2.53M | Scene, ViewLayer | Updating Geometry BVH Cylinder.019 95/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.42M, Peak:2.53M | Scene, ViewLayer | Updating Geometry BVH Cylinder.019 95/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.45M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.056 94/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.29 | Mem:2.45M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.056 94/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.46M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.028 34/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.46M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.028 34/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.47M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.029 35/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.47M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.029 35/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.48M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.030 36/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.48M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.030 36/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.48M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.031 37/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.48M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.031 37/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.49M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.055 93/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.49M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.055 93/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.50M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.032 38/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.50M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.032 38/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.51M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.054 92/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.51M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.054 92/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.51M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.053 91/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.51M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.053 91/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.52M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.052 90/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.52M, Peak:2.56M | Scene, ViewLayer | Updating Geometry BVH Cube.052 90/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.53M, Peak:2.57M | Scene, ViewLayer | Updating Geometry BVH Cube.033 39/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.53M, Peak:2.57M | Scene, ViewLayer | Updating Geometry BVH Cube.033 39/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.54M, Peak:2.58M | Scene, ViewLayer | Updating Geometry BVH Cube.051 89/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.54M, Peak:2.58M | Scene, ViewLayer | Updating Geometry BVH Cube.051 89/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.55M, Peak:2.59M | Scene, ViewLayer | Updating Geometry BVH Cube.034 40/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.30 | Mem:2.55M, Peak:2.59M | Scene, ViewLayer | Updating Geometry BVH Cube.034 40/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.55M, Peak:2.59M | Scene, ViewLayer | Updating Geometry BVH Cube.035 41/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.55M, Peak:2.59M | Scene, ViewLayer | Updating Geometry BVH Cube.035 41/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.56M, Peak:2.60M | Scene, ViewLayer | Updating Geometry BVH Cube.036 42/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.56M, Peak:2.60M | Scene, ViewLayer | Updating Geometry BVH Cube.036 42/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.57M, Peak:2.61M | Scene, ViewLayer | Updating Geometry BVH Cylinder.018 88/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.57M, Peak:2.61M | Scene, ViewLayer | Updating Geometry BVH Cylinder.018 88/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.60M, Peak:2.64M | Scene, ViewLayer | Updating Geometry BVH Cube.037 43/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.60M, Peak:2.64M | Scene, ViewLayer | Updating Geometry BVH Cube.037 43/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.60M, Peak:2.72M | Scene, ViewLayer | Updating Geometry BVH Cylinder.017 87/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.31 | Mem:2.60M, Peak:2.72M | Scene, ViewLayer | Updating Geometry BVH Cylinder.017 87/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.61M, Peak:2.72M | Scene, ViewLayer | Updating Geometry BVH Cube.038 44/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.61M, Peak:2.72M | Scene, ViewLayer | Updating Geometry BVH Cube.038 44/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.61M, Peak:2.72M | Scene, ViewLayer | Updating Geometry BVH Cylinder.003 45/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.61M, Peak:2.72M | Scene, ViewLayer | Updating Geometry BVH Cylinder.003 45/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.67M, Peak:2.78M | Scene, ViewLayer | Updating Geometry BVH Cylinder.004 46/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.67M, Peak:2.78M | Scene, ViewLayer | Updating Geometry BVH Cylinder.004 46/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.79M, Peak:2.83M | Scene, ViewLayer | Updating Geometry BVH Cylinder.005 47/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.79M, Peak:2.83M | Scene, ViewLayer | Updating Geometry BVH Cylinder.005 47/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.72M, Peak:2.83M | Scene, ViewLayer | Updating Geometry BVH Sphere.012 86/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.72M, Peak:2.83M | Scene, ViewLayer | Updating Geometry BVH Sphere.012 86/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.74M, Peak:2.85M | Scene, ViewLayer | Updating Geometry BVH Sphere.011 85/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.31 | Mem:2.74M, Peak:2.85M | Scene, ViewLayer | Updating Geometry BVH Sphere.011 85/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.74M, Peak:2.86M | Scene, ViewLayer | Updating Geometry BVH Cylinder.006 48/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.74M, Peak:2.86M | Scene, ViewLayer | Updating Geometry BVH Cylinder.006 48/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.32 | Mem:2.75M, Peak:2.86M | Scene, ViewLayer | Updating Geometry BVH Sphere.010 84/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.32 | Mem:2.75M, Peak:2.86M | Scene, ViewLayer | Updating Geometry BVH Sphere.010 84/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.80M, Peak:2.90M | Scene, ViewLayer | Updating Geometry BVH Torus.001 49/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.80M, Peak:2.90M | Scene, ViewLayer | Updating Geometry BVH Torus.001 49/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.83M, Peak:2.94M | Scene, ViewLayer | Updating Geometry BVH Sphere 50/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.83M, Peak:2.94M | Scene, ViewLayer | Updating Geometry BVH Sphere 50/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.88M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH Sphere.009 83/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.88M, Peak:2.99M | Scene, ViewLayer | Updating Geometry BVH Sphere.009 83/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.99M, Peak:3.01M | Scene, ViewLayer | Updating Geometry BVH Cube.039 51/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.32 | Mem:2.99M, Peak:3.01M | Scene, ViewLayer | Updating Geometry BVH Cube.039 51/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.32 | Mem:2.90M, Peak:3.01M | Scene, ViewLayer | Updating Geometry BVH Sphere.008 82/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.32 | Mem:2.90M, Peak:3.01M | Scene, ViewLayer | Updating Geometry BVH Sphere.008 82/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.32 | Mem:2.92M, Peak:3.03M | Scene, ViewLayer | Updating Geometry BVH Sphere.007 81/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.32 | Mem:2.92M, Peak:3.03M | Scene, ViewLayer | Updating Geometry BVH Sphere.007 81/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:2.97M, Peak:3.06M | Scene, ViewLayer | Updating Geometry BVH Cube.040 52/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:2.97M, Peak:3.06M | Scene, ViewLayer | Updating Geometry BVH Cube.040 52/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.33 | Mem:2.98M, Peak:3.06M | Scene, ViewLayer | Updating Geometry BVH Torus.003 80/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.33 | Mem:2.98M, Peak:3.06M | Scene, ViewLayer | Updating Geometry BVH Torus.003 80/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.33 | Mem:2.99M, Peak:3.11M | Scene, ViewLayer | Updating Geometry BVH Cylinder.016 79/129 | Building BVH
+Fra:1 Mem:43.64M (Peak 69.55M) | Time:00:03.33 | Mem:2.99M, Peak:3.11M | Scene, ViewLayer | Updating Geometry BVH Cylinder.016 79/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.12M, Peak:3.13M | Scene, ViewLayer | Updating Geometry BVH Cube.041 53/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.12M, Peak:3.13M | Scene, ViewLayer | Updating Geometry BVH Cube.041 53/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.05M, Peak:3.13M | Scene, ViewLayer | Updating Geometry BVH Cube.042 54/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.05M, Peak:3.13M | Scene, ViewLayer | Updating Geometry BVH Cube.042 54/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.06M, Peak:3.13M | Scene, ViewLayer | Updating Geometry BVH Cylinder.015 78/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.06M, Peak:3.13M | Scene, ViewLayer | Updating Geometry BVH Cylinder.015 78/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.06M, Peak:3.17M | Scene, ViewLayer | Updating Geometry BVH Cylinder.014 77/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.06M, Peak:3.17M | Scene, ViewLayer | Updating Geometry BVH Cylinder.014 77/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.18M, Peak:3.20M | Scene, ViewLayer | Updating Geometry BVH Cube.043 55/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.18M, Peak:3.20M | Scene, ViewLayer | Updating Geometry BVH Cube.043 55/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.11M, Peak:3.20M | Scene, ViewLayer | Updating Geometry BVH Cylinder.013 76/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.11M, Peak:3.20M | Scene, ViewLayer | Updating Geometry BVH Cylinder.013 76/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.07M, Peak:3.20M | Scene, ViewLayer | Updating Geometry BVH Cube.044 56/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.33 | Mem:3.07M, Peak:3.20M | Scene, ViewLayer | Updating Geometry BVH Cube.044 56/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.11M, Peak:3.23M | Scene, ViewLayer | Updating Geometry BVH Cube.050 75/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.33 | Mem:3.11M, Peak:3.23M | Scene, ViewLayer | Updating Geometry BVH Cube.050 75/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.12M, Peak:3.23M | Scene, ViewLayer | Updating Geometry BVH Cylinder.007 57/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.12M, Peak:3.23M | Scene, ViewLayer | Updating Geometry BVH Cylinder.007 57/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.15M, Peak:3.23M | Scene, ViewLayer | Updating Geometry BVH Cube.049 74/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.15M, Peak:3.23M | Scene, ViewLayer | Updating Geometry BVH Cube.049 74/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.15M, Peak:3.26M | Scene, ViewLayer | Updating Geometry BVH Cylinder.008 58/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.15M, Peak:3.26M | Scene, ViewLayer | Updating Geometry BVH Cylinder.008 58/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.18M, Peak:3.26M | Scene, ViewLayer | Updating Geometry BVH Cube.048 73/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.18M, Peak:3.26M | Scene, ViewLayer | Updating Geometry BVH Cube.048 73/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.18M, Peak:3.29M | Scene, ViewLayer | Updating Geometry BVH Cylinder.009 59/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.18M, Peak:3.29M | Scene, ViewLayer | Updating Geometry BVH Cylinder.009 59/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.21M, Peak:3.29M | Scene, ViewLayer | Updating Geometry BVH Cube.047 72/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.21M, Peak:3.29M | Scene, ViewLayer | Updating Geometry BVH Cube.047 72/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.21M, Peak:3.32M | Scene, ViewLayer | Updating Geometry BVH Cylinder.010 60/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.21M, Peak:3.32M | Scene, ViewLayer | Updating Geometry BVH Cylinder.010 60/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.24M, Peak:3.32M | Scene, ViewLayer | Updating Geometry BVH Cube.046 71/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.34 | Mem:3.24M, Peak:3.32M | Scene, ViewLayer | Updating Geometry BVH Cube.046 71/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.24M, Peak:3.36M | Scene, ViewLayer | Updating Geometry BVH Torus.002 61/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.24M, Peak:3.36M | Scene, ViewLayer | Updating Geometry BVH Torus.002 61/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.26M, Peak:3.36M | Scene, ViewLayer | Updating Geometry BVH Cube.045 70/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.26M, Peak:3.36M | Scene, ViewLayer | Updating Geometry BVH Cube.045 70/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.27M, Peak:3.39M | Scene, ViewLayer | Updating Geometry BVH Sphere.001 62/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.27M, Peak:3.39M | Scene, ViewLayer | Updating Geometry BVH Sphere.001 62/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.29M, Peak:3.39M | Scene, ViewLayer | Updating Geometry BVH Cylinder.012 69/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.34 | Mem:3.29M, Peak:3.39M | Scene, ViewLayer | Updating Geometry BVH Cylinder.012 69/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.31M, Peak:3.43M | Scene, ViewLayer | Updating Geometry BVH Cylinder.011 68/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.31M, Peak:3.43M | Scene, ViewLayer | Updating Geometry BVH Cylinder.011 68/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.35 | Mem:3.36M, Peak:3.46M | Scene, ViewLayer | Updating Geometry BVH Sphere.002 63/129 | Building BVH
+Fra:1 Mem:43.67M (Peak 69.55M) | Time:00:03.35 | Mem:3.36M, Peak:3.46M | Scene, ViewLayer | Updating Geometry BVH Sphere.002 63/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.36M, Peak:3.48M | Scene, ViewLayer | Updating Geometry BVH Sphere.006 67/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.41M, Peak:3.48M | Scene, ViewLayer | Updating Geometry BVH Sphere.006 67/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.39M, Peak:3.49M | Scene, ViewLayer | Updating Geometry BVH Sphere.003 64/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.39M, Peak:3.49M | Scene, ViewLayer | Updating Geometry BVH Sphere.003 64/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.41M, Peak:3.52M | Scene, ViewLayer | Updating Geometry BVH Sphere.005 66/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.41M, Peak:3.52M | Scene, ViewLayer | Updating Geometry BVH Sphere.005 66/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.44M, Peak:3.54M | Scene, ViewLayer | Updating Geometry BVH Sphere.004 65/129 | Building BVH
+Fra:1 Mem:43.65M (Peak 69.55M) | Time:00:03.35 | Mem:3.44M, Peak:3.54M | Scene, ViewLayer | Updating Geometry BVH Sphere.004 65/129 | Building OptiX acceleration structure
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.35 | Mem:3.47M, Peak:3.57M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.35 | Mem:3.47M, Peak:3.57M | Scene, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.35 | Mem:3.49M, Peak:3.57M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:43.63M (Peak 69.55M) | Time:00:03.35 | Mem:3.49M, Peak:3.57M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.35 | Mem:3.49M, Peak:3.57M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.36 | Mem:7.43M, Peak:7.43M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.36 | Mem:7.43M, Peak:7.43M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.36 | Mem:7.43M, Peak:7.43M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.36 | Mem:7.43M, Peak:7.43M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.36 | Mem:7.43M, Peak:7.43M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.36 | Mem:7.51M, Peak:7.51M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:47.57M (Peak 69.55M) | Time:00:03.36 | Mem:7.51M, Peak:7.51M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:47.67M (Peak 69.55M) | Time:00:03.36 | Mem:7.61M, Peak:7.61M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:47.67M (Peak 69.55M) | Time:00:03.36 | Mem:7.61M, Peak:7.61M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:47.68M (Peak 69.55M) | Time:00:03.36 | Mem:7.53M, Peak:7.61M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:47.68M (Peak 69.55M) | Time:00:03.36 | Mem:7.61M, Peak:7.61M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:47.68M (Peak 69.55M) | Time:00:03.36 | Mem:7.61M, Peak:7.61M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:47.68M (Peak 69.55M) | Time:00:03.36 | Mem:7.61M, Peak:7.61M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:51.69M (Peak 69.55M) | Time:00:03.37 | Mem:359.61M, Peak:359.61M | Scene, ViewLayer | Sample 0/10
+Fra:1 Mem:86.48M (Peak 86.48M) | Time:00:03.39 | Remaining:00:00.24 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 1/10
+Fra:1 Mem:101.14M (Peak 123.11M) | Time:00:15.77 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 10/10
+Fra:1 Mem:101.14M (Peak 123.11M) | Time:00:15.77 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Finished
+Saved: '/content/Astra-23330-p1lgmqy4/23330/preview/01-Cover.png'
+Time: 00:16.05 (Saving: 00:00.28)
+
+RENDERED preview/01-Cover.png OPTIX ['Tesla T4']
+Fra:1 Mem:86.49M (Peak 86.49M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Backdrop
+Fra:1 Mem:86.49M (Peak 86.49M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Exhibition base
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Edge
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Bounce
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot.003
+Fra:1 Mem:86.96M (Peak 86.96M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal.003
+Fra:1 Mem:86.63M (Peak 86.96M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Felt insert
+Fra:1 Mem:86.70M (Peak 86.96M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.023
+Fra:1 Mem:86.75M (Peak 86.96M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.022
+Fra:1 Mem:86.73M (Peak 86.96M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.021
+Fra:1 Mem:86.73M (Peak 86.96M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.020
+Fra:1 Mem:86.73M (Peak 86.96M) | Time:00:00.00 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.019
+Fra:1 Mem:86.73M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.018
+Fra:1 Mem:86.73M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter.003
+Fra:1 Mem:86.73M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.003
+Fra:1 Mem:86.83M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim.003
+Fra:1 Mem:86.55M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Exhibition inlay
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Lower lip
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour seam
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl.003
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Shell
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown
+Fra:1 Mem:86.64M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Satin inset
+Fra:1 Mem:86.55M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal.003
+Fra:1 Mem:86.63M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.001
+Fra:1 Mem:86.67M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.002
+Fra:1 Mem:86.54M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.011
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.003
+Fra:1 Mem:86.55M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.010
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.004
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.009
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.005
+Fra:1 Mem:86.52M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel.003
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.006
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover.003
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.007
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin.003
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.008
+Fra:1 Mem:86.51M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot.002
+Fra:1 Mem:86.63M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.009
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.010
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Badge
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal.002
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.017
+Fra:1 Mem:86.51M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Wave emblem
+Fra:1 Mem:86.50M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.016
+Fra:1 Mem:86.54M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.015
+Fra:1 Mem:86.52M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.014
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.013
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.012
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter.002
+Fra:1 Mem:86.56M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.002
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Wave emblem.001
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Wave emblem.002
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Face trim
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim.002
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Light slit
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Soft landing block
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Lower piping
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl.002
+Fra:1 Mem:86.55M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.001
+Fra:1 Mem:86.54M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.002
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal.002
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.003
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.004
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.008
+Fra:1 Mem:86.50M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.005
+Fra:1 Mem:86.56M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.007
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Light slit.001
+Fra:1 Mem:86.56M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.006
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Soft landing block.001
+Fra:1 Mem:86.54M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel.002
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Lower piping.001
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover.002
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.007
+Fra:1 Mem:86.50M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin.002
+Fra:1 Mem:86.56M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.008
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot.001
+Fra:1 Mem:86.58M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.009
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.010
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal.001
+Fra:1 Mem:86.51M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.011
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.011
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.010
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.009
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.008
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.007
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.006
+Fra:1 Mem:86.67M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter.001
+Fra:1 Mem:86.69M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.001
+Fra:1 Mem:86.51M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion.001
+Fra:1 Mem:86.69M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim.001
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion.002
+Fra:1 Mem:86.67M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl.001
+Fra:1 Mem:86.51M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion.003
+Fra:1 Mem:86.67M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal.001
+Fra:1 Mem:86.51M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Badge glint
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Glaze
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover
+Fra:1 Mem:86.67M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel
+Fra:1 Mem:86.54M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.005
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.004
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.001
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.003
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.002
+Fra:1 Mem:86.53M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel.001
+Fra:1 Mem:86.56M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover.001
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin.001
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal
+Fra:1 Mem:86.60M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.005
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.004
+Fra:1 Mem:86.59M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.003
+Fra:1 Mem:86.67M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.002
+Fra:1 Mem:86.69M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.001
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal
+Fra:1 Mem:86.51M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk
+Fra:1 Mem:86.50M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter
+Fra:1 Mem:86.49M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Initializing
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:81.21M (Peak 86.96M) | Time:00:00.03 | Mem:389.14M, Peak:394.41M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:81.21M (Peak 86.96M) | Time:00:00.04 | Mem:389.14M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.04 | Mem:389.15M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:82.54M (Peak 86.96M) | Time:00:00.04 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube 2/116 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.96M) | Time:00:00.04 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.030 126/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.96M) | Time:00:00.04 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.030 126/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.04 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder 3/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.04 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder 3/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.63M (Peak 86.96M) | Time:00:00.04 | Mem:390.48M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.029 125/125 | Building BVH
+Fra:1 Mem:82.63M (Peak 86.96M) | Time:00:00.04 | Mem:390.55M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.029 125/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.04 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.001 4/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.04 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.001 4/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.63M (Peak 86.96M) | Time:00:00.04 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.024 124/125 | Building BVH
+Fra:1 Mem:82.63M (Peak 86.96M) | Time:00:00.04 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.024 124/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.04 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus 5/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.04 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus 5/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.04 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.023 123/125 | Building BVH
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.04 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.023 123/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.04 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.001 6/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.04 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.001 6/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.04 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.022 122/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.04 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.022 122/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.002 7/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.002 7/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.021 121/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.021 121/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.003 8/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.003 8/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.020 120/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.020 120/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.004 9/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.004 9/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.019 119/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.019 119/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.005 10/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.005 10/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.005 118/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.005 118/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.006 11/125 | Building BVH
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.05 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.006 11/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.028 117/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.05 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.028 117/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.05 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.007 12/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.05 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.007 12/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.027 116/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.027 116/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.06 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.008 13/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.06 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.008 13/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.026 115/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.026 115/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.06 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.009 14/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.06 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.009 14/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.025 114/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.025 114/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.06 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.010 15/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.010 15/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.062 113/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.062 113/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.011 16/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.011 16/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.061 112/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.061 112/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.012 17/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.012 17/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.060 111/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.060 111/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.013 18/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.06 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.013 18/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.059 110/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.059 110/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.014 19/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.014 19/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.058 109/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.058 109/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.015 20/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.015 20/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.057 108/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.057 108/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.016 21/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.016 21/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.024 107/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.024 107/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.07 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.002 22/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.07 | Mem:390.48M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.002 22/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.023 106/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.07 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.023 106/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.07 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.017 23/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.07 | Mem:390.51M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.017 23/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.018 105/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.018 105/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.018 24/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.018 24/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.017 104/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.017 104/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.019 25/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.019 25/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.016 103/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.016 103/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.020 26/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.020 26/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.015 102/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.015 102/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.021 27/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.021 27/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.014 101/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.014 101/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.022 28/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.022 28/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.013 100/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.013 100/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.023 29/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.023 29/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.004 99/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.004 99/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.024 30/125 | Building BVH
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.09 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.024 30/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.022 98/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.022 98/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.025 31/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.025 31/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.021 97/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.021 97/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.026 32/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.026 32/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.020 96/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.020 96/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.027 33/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.027 33/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.019 95/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.019 95/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.028 34/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.09 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.028 34/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.056 94/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.09 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.056 94/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.029 35/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.029 35/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.055 93/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.055 93/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.030 36/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.030 36/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.054 92/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.054 92/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.031 37/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.031 37/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.053 91/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.053 91/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.032 38/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.032 38/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.052 90/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.052 90/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.033 39/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.033 39/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.051 89/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.051 89/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.034 40/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.034 40/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.018 88/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.018 88/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.11 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.035 41/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.11 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.035 41/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.017 87/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.017 87/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.11 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.036 42/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.11 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.036 42/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.012 86/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.012 86/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.037 43/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.037 43/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.011 85/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.011 85/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.038 44/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.038 44/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.010 84/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.010 84/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.003 45/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.003 45/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.11 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.009 83/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.11 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.009 83/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.004 46/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.11 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.004 46/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.008 82/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.008 82/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.005 47/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.005 47/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.007 81/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.007 81/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.006 48/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.006 48/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.003 80/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.48M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.003 80/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.001 49/125 | Building BVH
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.12 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.001 49/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.016 79/125 | Building BVH
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.12 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.016 79/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere 50/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.48M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere 50/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.015 78/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.015 78/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.039 51/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.12 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.039 51/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.014 77/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.014 77/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.13 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.040 52/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.040 52/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.013 76/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.013 76/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.13 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.041 53/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.13 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.041 53/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.050 75/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.050 75/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.042 54/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.042 54/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.049 74/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.049 74/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.043 55/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.043 55/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.048 73/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.048 73/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.044 56/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.044 56/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.047 72/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.047 72/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.007 57/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.007 57/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.13 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.046 71/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.13 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.046 71/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.008 58/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.008 58/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.045 70/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.50M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.045 70/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.009 59/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.009 59/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.012 69/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.49M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.012 69/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.010 60/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.010 60/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.46M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.011 68/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.011 68/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.002 61/125 | Building BVH
+Fra:1 Mem:82.58M (Peak 86.96M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.002 61/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.006 67/125 | Building BVH
+Fra:1 Mem:82.57M (Peak 86.96M) | Time:00:00.14 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.006 67/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.001 62/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.001 62/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.005 66/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.14 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.005 66/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.002 63/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.15 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.002 63/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.004 65/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.15 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.004 65/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.003 64/125 | Building BVH
+Fra:1 Mem:82.56M (Peak 86.96M) | Time:00:00.15 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.003 64/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.96M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:82.55M (Peak 86.96M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:1 Mem:82.55M (Peak 86.96M) | Time:00:00.15 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:82.55M (Peak 86.96M) | Time:00:00.15 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.15 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.15 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.15 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.15 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.15 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.15 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.15 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:86.39M (Peak 86.96M) | Time:00:00.15 | Mem:394.31M, Peak:394.41M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.16 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.16 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.16 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.16 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.16 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.16 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 0/10
+Fra:1 Mem:86.48M (Peak 86.96M) | Time:00:00.18 | Remaining:00:00.24 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 1/10
+Fra:1 Mem:101.14M (Peak 123.11M) | Time:00:11.28 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 10/10
+Fra:1 Mem:101.14M (Peak 123.11M) | Time:00:11.28 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Finished
+Saved: '/content/Astra-23330-p1lgmqy4/23330/preview/02-Plan.png'
+Time: 00:11.48 (Saving: 00:00.20)
+
+RENDERED preview/02-Plan.png OPTIX ['Tesla T4']
+Fra:1 Mem:86.49M (Peak 86.49M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Backdrop
+Fra:1 Mem:86.49M (Peak 86.49M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Exhibition base
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Edge
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Bounce
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot.003
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal.003
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Felt insert
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.023
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.022
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.021
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.020
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.019
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.018
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter.003
+Fra:1 Mem:86.73M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.003
+Fra:1 Mem:86.67M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Exhibition inlay
+Fra:1 Mem:86.67M (Peak 86.73M) | Time:00:00.01 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Lower lip
+Fra:1 Mem:86.67M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour seam
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim.003
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl.003
+Fra:1 Mem:86.64M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Shell
+Fra:1 Mem:86.64M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown
+Fra:1 Mem:86.64M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Satin inset
+Fra:1 Mem:86.64M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib
+Fra:1 Mem:86.64M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.001
+Fra:1 Mem:86.64M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.002
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal.003
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.011
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.010
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.009
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.003
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.004
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.005
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.006
+Fra:1 Mem:86.54M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel.003
+Fra:1 Mem:86.54M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover.003
+Fra:1 Mem:86.54M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin.003
+Fra:1 Mem:86.54M (Peak 86.73M) | Time:00:00.02 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot.002
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.007
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.008
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.009
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Crown rib.010
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Badge
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal.002
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Wave emblem
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Wave emblem.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Wave emblem.002
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Face trim
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.017
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.016
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.015
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.014
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.013
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.012
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter.002
+Fra:1 Mem:86.55M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.002
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Light slit
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Soft landing block
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Lower piping
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.001
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.002
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.03 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim.002
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.003
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.004
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.005
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl.002
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Light slit.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Soft landing block.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Lower piping.001
+Fra:1 Mem:86.54M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal.002
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.006
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.007
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.008
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.009
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.010
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.008
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.007
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.006
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel.002
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover.002
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin.002
+Fra:1 Mem:86.50M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Side pleat.011
+Fra:1 Mem:86.50M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion
+Fra:1 Mem:86.50M (Peak 86.73M) | Time:00:00.04 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.011
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.010
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.009
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.008
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.007
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.006
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk.001
+Fra:1 Mem:86.60M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion.002
+Fra:1 Mem:86.60M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel medallion.003
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl.001
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Badge glint
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Glaze
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping
+Fra:1 Mem:86.63M (Peak 86.73M) | Time:00:00.05 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.001
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal.001
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.005
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.002
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decal seal
+Fra:1 Mem:86.53M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Rosette bowl
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.004
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Striping.003
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Accent panel.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain cover.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Graphic fin.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Enamel dot
+Fra:1 Mem:86.64M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Porcelain rim
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Seal
+Fra:1 Mem:86.65M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Nonfunctional solid disk
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.005
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.004
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.003
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.002
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal.001
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Decorative petal
+Fra:1 Mem:86.59M (Peak 86.73M) | Time:00:00.06 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Synchronizing object | Colour perimeter
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Initializing
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:86.48M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:86.48M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:86.48M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:86.48M (Peak 86.73M) | Time:00:00.07 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:81.21M (Peak 86.73M) | Time:00:00.07 | Mem:389.14M, Peak:394.41M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:81.21M (Peak 86.73M) | Time:00:00.07 | Mem:389.14M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:82.56M (Peak 86.73M) | Time:00:00.07 | Mem:389.15M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.030 126/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.030 126/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.029 125/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.029 125/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.024 124/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.024 124/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.023 123/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.023 123/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.022 122/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.022 122/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.021 121/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.021 121/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.020 120/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.07 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.020 120/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.019 119/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.019 119/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.005 118/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.005 118/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.028 117/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.028 117/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.027 116/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.027 116/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.026 115/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.026 115/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.025 114/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.025 114/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.062 113/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.062 113/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.061 112/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.061 112/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.060 111/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.060 111/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.059 110/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.08 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.059 110/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.058 109/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.058 109/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.057 108/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.057 108/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.024 107/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.024 107/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.023 106/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.023 106/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.018 105/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.018 105/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.017 104/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.017 104/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.016 103/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.016 103/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.015 102/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.015 102/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.014 101/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.014 101/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.013 100/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.09 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.013 100/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.004 99/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.004 99/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.022 98/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.022 98/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.021 97/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.021 97/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.020 96/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.020 96/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.019 95/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.019 95/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.056 94/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.056 94/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.055 93/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.055 93/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.054 92/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.054 92/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.053 91/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.053 91/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.052 90/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.052 90/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.051 89/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.051 89/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.10 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.018 88/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.018 88/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.017 87/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.017 87/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.012 86/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.012 86/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.011 85/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.011 85/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.010 84/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.010 84/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.009 83/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.009 83/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.008 82/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.008 82/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.007 81/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.007 81/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.003 80/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.003 80/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.016 79/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.016 79/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.015 78/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.11 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.015 78/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.014 77/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.014 77/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.013 76/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.013 76/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.050 75/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.050 75/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.049 74/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.049 74/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.048 73/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.048 73/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.047 72/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.047 72/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.046 71/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.046 71/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.045 70/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.045 70/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.012 69/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.012 69/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.011 68/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.011 68/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.006 67/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.12 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.006 67/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.005 66/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.005 66/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.004 65/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.004 65/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.003 64/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.003 64/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.002 63/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.002 63/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.001 62/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere.001 62/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.002 61/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.002 61/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.010 60/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.010 60/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.009 59/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.009 59/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.008 58/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.008 58/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.007 57/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.13 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.007 57/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.044 56/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.044 56/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.043 55/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.043 55/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.042 54/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.042 54/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.041 53/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.041 53/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.040 52/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.040 52/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.039 51/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.039 51/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere 50/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Sphere 50/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.001 49/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus.001 49/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.006 48/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.006 48/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.005 47/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.005 47/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.004 46/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.14 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.004 46/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.003 45/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.003 45/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.038 44/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.038 44/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.037 43/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.037 43/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.036 42/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.036 42/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.035 41/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.035 41/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.034 40/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.034 40/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.033 39/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.033 39/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.032 38/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.032 38/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.031 37/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.031 37/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.030 36/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.030 36/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.029 35/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.029 35/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.028 34/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.15 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.028 34/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.027 33/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.027 33/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.026 32/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.026 32/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.025 31/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.025 31/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.024 30/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.024 30/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.023 29/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.023 29/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.022 28/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.022 28/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.021 27/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.021 27/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.020 26/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.020 26/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.019 25/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.019 25/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.018 24/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.018 24/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.017 23/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.017 23/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.002 22/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.16 | Mem:390.42M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.002 22/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.016 21/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.016 21/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.015 20/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.015 20/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.014 19/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.014 19/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.013 18/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.013 18/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.012 17/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.012 17/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.011 16/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.011 16/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.010 15/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.010 15/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.009 14/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.009 14/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.008 13/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.008 13/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.007 12/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.007 12/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.006 11/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.006 11/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.005 10/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.17 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.005 10/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.004 9/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.004 9/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.003 8/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.003 8/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.002 7/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.002 7/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.001 6/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.44M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube.001 6/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus 5/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.43M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Torus 5/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.001 4/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.40M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder.001 4/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder 3/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.39M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cylinder 3/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube 2/125 | Building BVH
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Geometry BVH Cube 2/125 | Building OptiX acceleration structure
+Fra:1 Mem:82.54M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:82.55M (Peak 86.73M) | Time:00:00.18 | Mem:390.45M, Peak:394.41M | Scene, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:1 Mem:82.55M (Peak 86.73M) | Time:00:00.18 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:82.55M (Peak 86.73M) | Time:00:00.18 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:390.47M, Peak:394.41M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:86.39M (Peak 86.73M) | Time:00:00.19 | Mem:394.31M, Peak:394.41M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.19 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 0/10
+Fra:1 Mem:86.49M (Peak 86.73M) | Time:00:00.23 | Remaining:00:00.28 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 1/10
+Fra:1 Mem:101.14M (Peak 123.11M) | Time:00:10.61 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Sample 10/10
+Fra:1 Mem:101.14M (Peak 123.11M) | Time:00:10.61 | Mem:394.41M, Peak:394.41M | Scene, ViewLayer | Finished
+Saved: '/content/Astra-23330-p1lgmqy4/23330/preview/03-Trim.png'
+Time: 00:10.74 (Saving: 00:00.12)
+
+RENDERED preview/03-Trim.png OPTIX ['Tesla T4']
+T4_RENDER_COMPLETE 23330 OPTIX ['Tesla T4'] proof
+
+Blender quit

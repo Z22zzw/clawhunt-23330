@@ -1,0 +1,48 @@
+{
+  "basis": "Evan-10-20261230-0017 / 23330",
+  "origin": "User-provided, AI-assisted original decorative asset. No third-party geometry or textures.",
+  "fields_below": "Earlier local candidate only. These checksums and pictures are NOT T4 evidence.",
+  "original": {
+    "Reference/Manta.blend": {
+      "sha256": "4a78050c77fa9ff47a118f169dbb0217c4a50e7d573de88efc5c856bcafd1564",
+      "bytes": 281328
+    },
+    "Evidence/audit.json": {
+      "sha256": "7d9a8ff9e3dea770d3d1c8b9029ad6d6b1ce177f7c1dfaaa1fed278dd3c88a01",
+      "bytes": 377
+    },
+    "Evidence/cover.png": {
+      "sha256": "b6effd54ef8fe25d231b2d57e8cb8e7b3404db133a199c8a0cddd8c42c260542",
+      "bytes": 945179,
+      "wh": [
+        1000,
+        750
+      ]
+    },
+    "Evidence/plan.png": {
+      "sha256": "203f97220092068a16f7655562d83d3962c8083ea5e700992c5a24d834f6081b",
+      "bytes": 883914,
+      "wh": [
+        960,
+        720
+      ]
+    },
+    "Evidence/trim.png": {
+      "sha256": "3ce386d5684f22f55b05fa97c1862b312fb9ab0bb748454492e88e4a0530e7fa",
+      "bytes": 907962,
+      "wh": [
+        960,
+        720
+      ]
+    },
+    "Verify/project.py": {
+      "sha256": "e716aff95850635417203ea224fd84ce1c25c592e337ff0af49da71b3e7414cc",
+      "bytes": 4842
+    },
+    "Verify/studio.py": {
+      "sha256": "f850efa648e2f27d2979408dbe3595b7a7c4a5c15e8582ccbcae9ff047406f65",
+      "bytes": 5218
+    }
+  },
+  "changes": "Art direction adjustment to the decorative tabs and colored inserts, new verification, Cycles T4. Source generator adapted for 4.5.3 LTS. No engineering data."
+}

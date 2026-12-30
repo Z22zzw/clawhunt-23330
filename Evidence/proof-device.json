@@ -1,0 +1,49 @@
+{
+  "version": "4.5.3 LTS",
+  "model": "Manta.blend",
+  "model_sha256": "8d523e8924b56cde942cf60ce301701f8698222dc0a921211cdee229dd4a770d",
+  "backend": "OPTIX",
+  "enabled": [
+    "Tesla T4"
+  ],
+  "cpu_enabled": false,
+  "scene_device": "GPU",
+  "frames": [
+    {
+      "file": "preview/01-Cover.png",
+      "frame": 1,
+      "camera": "Cover",
+      "dimensions": [
+        800,
+        600
+      ],
+      "samples": 10,
+      "seconds": 16.065,
+      "sha256": "899482d420fc2b57d825387b528cec1c059581793f9dbea2a7138b4fa819abbd"
+    },
+    {
+      "file": "preview/02-Plan.png",
+      "frame": 1,
+      "camera": "Plan",
+      "dimensions": [
+        800,
+        600
+      ],
+      "samples": 10,
+      "seconds": 11.492,
+      "sha256": "475e92d5cfa1c774f43eb5b92d8784ec65ea81c09ce19bd3e0890ef1375c7174"
+    },
+    {
+      "file": "preview/03-Trim.png",
+      "frame": 1,
+      "camera": "Trim",
+      "dimensions": [
+        800,
+        600
+      ],
+      "samples": 10,
+      "seconds": 10.755,
+      "sha256": "f1d0229e6a0894ab5110186ac544cef521c81da4ab7c8490cbde188ca23d6342"
+    }
+  ]
+}
